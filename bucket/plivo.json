@@ -1,16 +1,16 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Command-line interface for the Plivo API",
   "homepage": "https://github.com/plivo/plivo-cli",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/plivo/plivo-cli/releases/download/v1.5.0/plivo_windows_amd64.exe#/plivo.exe",
-      "hash": "9c2aa1c33719f8c9fb135d28790262f47dc397bb657fc681a91c50cd6e9d5a04"
+      "url": "https://github.com/plivo/plivo-cli/releases/download/v1.5.1/plivo_windows_amd64.exe#/plivo.exe",
+      "hash": "fc00bf2001dc32fa7989d4cc9aa5b5f42cbadb88961f49a0ec095f91d1c8b487"
     },
     "arm64": {
-      "url": "https://github.com/plivo/plivo-cli/releases/download/v1.5.0/plivo_windows_arm64.exe#/plivo.exe",
-      "hash": "c623b3636adaade96e51836bfad8137b942d935057402c5b278545839ecb5e35"
+      "url": "https://github.com/plivo/plivo-cli/releases/download/v1.5.1/plivo_windows_arm64.exe#/plivo.exe",
+      "hash": "778dae6e7bc553f11fa28accb4012011b5587960b1e6c4b1948fd4f2a3869137"
     }
   },
   "bin": "plivo.exe",

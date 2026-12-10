@@ -5,23 +5,23 @@ class Plivo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/plivo/plivo-cli/releases/download/v1.5.0/plivo_darwin_arm64"
-      sha256 "438d6b7ec7363c770f32a47a5dec3a2a124a16ac9a422bbeccc7932d4b7134ce"
+      url "https://github.com/plivo/plivo-cli/releases/download/v1.5.1/plivo_darwin_arm64"
+      sha256 "8fd32a4d9cc69217d3c7ec0bd828fcaf5014772b2f4f343214b9e7a24d9553cb"
     end
     on_intel do
-      url "https://github.com/plivo/plivo-cli/releases/download/v1.5.0/plivo_darwin_amd64"
-      sha256 "e8361b6ec93f195fd0754928a67b74e4b2c8a53897c88a8c68b15897b350239c"
+      url "https://github.com/plivo/plivo-cli/releases/download/v1.5.1/plivo_darwin_amd64"
+      sha256 "4cb1db844f1392c4b2ff219b269c8514d26ef81c302bfefbceffd8bf629c7626"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/plivo/plivo-cli/releases/download/v1.5.0/plivo_linux_arm64"
-      sha256 "2b3b72d49a6bf25d2195554ac33c3989eac5a0fe9e90ea670e6ed0178eed3cfd"
+      url "https://github.com/plivo/plivo-cli/releases/download/v1.5.1/plivo_linux_arm64"
+      sha256 "00214c344616e80222d51cb6a8e952f7110353df1362372b5967d5b0f9c88215"
     end
     on_intel do
-      url "https://github.com/plivo/plivo-cli/releases/download/v1.5.0/plivo_linux_amd64"
-      sha256 "cdaef390880f66818a2d0e6179d106d5c81fd61a1b54e330ea65827dfb31330b"
+      url "https://github.com/plivo/plivo-cli/releases/download/v1.5.1/plivo_linux_amd64"
+      sha256 "b690c8c570fad682c40781ace0652b3322fa853e14469e9c0569e54a77d5f07e"
     end
   end
 
